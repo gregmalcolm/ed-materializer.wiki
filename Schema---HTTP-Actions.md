@@ -1,6 +1,6 @@
 Currently most of the resources available via the API confirm to basic CRUD patterns
 
-# GET "index" urls
+## GET "index" urls
 
 Page sizes are currently 500 items (we are probably going to shortern them at some point)
 
@@ -10,7 +10,7 @@ Example through CURL (runnable in git bash or unix):
 curl -i -H "Content-Type: application/json" http://ed-materializer-env.elasticbeanstalk.com/api/v2/world_surveys/\?page=1
 ```
 
-## Query Param Options
+### Query Param Options
 
 Standard paging stuff
 

@@ -10,7 +10,7 @@ Example through CURL (runnable in git bash or unix):
 curl -i -H "Content-Type: application/json" http://ed-materializer-env.elasticbeanstalk.com/api/v2/world_surveys/\?page=1
 ```
 
-## queryparam options
+## Query Param Options
 
 Standard paging stuff
 

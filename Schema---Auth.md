@@ -4,6 +4,10 @@ Authorization is only required for write access and accessing sensitive data. Mo
 
 Authorization is managed using token model authentication. First you need to log in to retreive the auth tokens. then pass the tokens with each http request.
 
+### Account Creation
+
+Still manually managed for now. Something will be arranged for this shortly. Accounts are available on request.
+
 ### Sign in
 
 #### POST /auth/sign_in

@@ -8,7 +8,7 @@ Facilitate bare bones prospecting with basic Jumponium hunters as the most obvio
 
 #### World Surveys
 
-ed-materializer-env.elasticbeanstalk.com/api/v1/world_surveys/
+http://ed-materializer-env.elasticbeanstalk.com/api/v1/world_surveys/
 
 Combines world data and materials surveying. Uniqueness is based on System + World + Commander
 

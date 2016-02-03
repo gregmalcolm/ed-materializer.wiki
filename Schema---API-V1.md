@@ -6,15 +6,17 @@ Facilitate bare bones prospecting with basic Jumponium hunters as the most obvio
 
 ### Data
 
+#### Star Surveys
+http://ed-materializer-env.elasticbeanstalk.com/api/v1/star_surveys/
+
+Star data. Uniqueness is based on System + Star
+
+
 #### World Surveys
 
 http://ed-materializer-env.elasticbeanstalk.com/api/v1/world_surveys/
 
 Combines world data and materials surveying. Uniqueness is based on System + World + Commander
-
-ed-materializer-env.elasticbeanstalk.com/api/v1/star_surveys/
-
-Combines world data and materials surveying. Uniqueness is based on System + Star
 
 ### Data Import
 

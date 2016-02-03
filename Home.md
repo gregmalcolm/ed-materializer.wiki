@@ -1,4 +1,4 @@
-# Servers
+## Servers
 
 Development:
 
@@ -10,6 +10,6 @@ Production:
 
 http://ed-materializer-env.elasticbeanstalk.com/
 
-# Schema
+## Schema
 
 Documented [here](Schema)

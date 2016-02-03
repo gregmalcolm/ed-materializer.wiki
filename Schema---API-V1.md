@@ -4,6 +4,8 @@
 
 Facilitate bare bones prospecting with basic Jumponium hunters as the most obvious user. Designed for use with EDDiscovery as the client initially.
 
+## api v1 GET schema
+
 ## Data
 
 ### World Surveys

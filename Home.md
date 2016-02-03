@@ -1,1 +1,1 @@
-([Schema](schema))
+[Schema](Schema)

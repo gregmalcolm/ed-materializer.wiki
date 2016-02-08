@@ -6,9 +6,7 @@ Page sizes are currently 500 items (we are probably going to shortern them at so
 
 Example through CURL (runnable in git bash or unix):
 
-```
-curl -i -H "Content-Type: application/json" http://ed-materializer-env.elasticbeanstalk.com/api/v2/world_surveys/\?page=1
-```
+`curl -i -H "Content-Type: application/json" http://ed-materializer-env.elasticbeanstalk.com/api/v2/world_surveys/\?page=1`
 
 ### Query Param Options
 
@@ -29,8 +27,9 @@ Filtering attributes vary. These are common options:
 Examples:
 
 Filter on commander and world: 
+
 `curl -i -H "Content-Type: application/json" http://ed-materializer-env.elasticbeanstalk.com/api/v2/world_surveys/?commander=marlon%20blake&world=A%205&page=1`
+
 Find all records after 30th Dec 2015 
-```
-curl -i -H "Content-Type: application/json" https://ed-materializer.herokuapp.com/api/v1/world_surveys/?updated_after=2015-12-30
-```
+
+`curl -i -H "Content-Type: application/json" https://ed-materializer.herokuapp.com/api/v1/world_surveys/?updated_after=2015-12-30`

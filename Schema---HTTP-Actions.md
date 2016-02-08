@@ -4,7 +4,7 @@ Currently most of the resources available via the API confirm to basic CRUD patt
 
 Example:
 
-GET /api/v2/world_surveys/
+`GET /api/v2/world_surveys/`
 
 Page sizes are currently 500 items (we are probably going to shorten them at some point)
 
@@ -42,7 +42,7 @@ Find all records after 30th Dec 2015
 
 Example:
 
-GET /api/v2/world_surveys/:id
+`GET /api/v2/world_surveys/:id`
 
 Currently uses numerical ids
 
@@ -56,7 +56,7 @@ Note: Requires an access_token. See [Auth](Schema---Auth)
 
 Example:
 
-POST /api/v1/world_surveys
+`POST /api/v1/world_surveys`
 
 Curl example:
 

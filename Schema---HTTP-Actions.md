@@ -52,7 +52,7 @@ This returns the record where id=1
 
 ## POST record inserts
 
-Note: Requires an access_token. See (Auth)[Auth]
+Note: Requires an access_token. See (Auth)[Schema---Auth]
 
 Example:
 

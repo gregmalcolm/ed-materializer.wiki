@@ -2,7 +2,11 @@ Currently most of the resources available via the API confirm to basic CRUD patt
 
 ## GET "index" urls
 
-Page sizes are currently 500 items (we are probably going to shortern them at some point)
+Example:
+
+GET /api/v2/world_surveys/
+
+Page sizes are currently 500 items (we are probably going to shorten them at some point)
 
 Example through CURL (runnable in git bash or unix):
 
@@ -33,3 +37,27 @@ Filter on commander and world:
 Find all records after 30th Dec 2015 
 
 `curl -i -H "Content-Type: application/json" https://ed-materializer.herokuapp.com/api/v1/world_surveys/?updated_after=2015-12-30`
+
+## GET "show" with ID urls
+
+Example:
+
+GET /api/v2/world_surveys/:id
+
+Currently uses numerical ids
+
+This returns the record where id=1
+
+`curl -i -H "Content-Type: application/json" https://ed-materializer.herokuapp.com/api/v2/world_surveys/1`
+
+## POST record inserts
+
+Note: Requires an access_token. See (Auth)[Auth]
+
+Example:
+
+POST /api/v1/world_surveys
+
+_Curl example (change client, to use your own auth tokens)_
+
+`curl -i -H "Accept: application/json" -H "Content-Type: application/json" -H "access_token: ACCESS_TOKEN" -H "client: CLIENT" -H "uid: jenny@example.com" -X POST -d '{"world_survey":{"system": "test", "commander": "test", "world": "A 1", "iron": "true"}}' https://ed-materializer.herokuapp.com/api/v1/world_surveys`

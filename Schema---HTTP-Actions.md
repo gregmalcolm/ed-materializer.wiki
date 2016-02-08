@@ -58,6 +58,8 @@ Example:
 
 POST /api/v1/world_surveys
 
-_Curl example (change client, to use your own auth tokens)_
+Curl example:
+
+Note: change uid, access_token and client, to use your own auth tokens):
 
 `curl -i -H "Accept: application/json" -H "Content-Type: application/json" -H "access_token: ACCESS_TOKEN" -H "client: CLIENT" -H "uid: jenny@example.com" -X POST -d '{"world_survey":{"system": "test", "commander": "test", "world": "A 1", "iron": "true"}}' https://ed-materializer.herokuapp.com/api/v1/world_surveys`

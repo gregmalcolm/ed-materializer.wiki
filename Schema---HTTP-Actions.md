@@ -80,7 +80,7 @@ If the return code is 204 then you were successful
 
 Note: Requires an access_token. See [Auth](Schema---Auth)
 
-`DELETE /api/v2/world_surveys/:id'
+`DELETE /api/v2/world_surveys/:id`
 
 This example assumes we want to remove the record where id=4:
 

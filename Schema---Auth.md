@@ -14,9 +14,8 @@ Still manually managed for now. Something will be arranged for this shortly. Acc
 
 Example:
 
-```
-curl -i -H "Accept: application/json" -H "Content-Type: application/json" -X POST -d '{"email": "jenny@example.com", "password": "SECRET"}' http://ed-materializer-env.elasticbeanstalk.com/auth/sign_in
-```
+`curl -i -H "Accept: application/json" -H "Content-Type: application/json" -X POST -d '{"email": "jenny@example.com", "password": "SECRET"}' http://ed-materializer-env.elasticbeanstalk.com/auth/sign_in`
+
 This will give you the necessary tokens in the header response.
 
 The values you will need to send with requests are:
@@ -40,8 +39,6 @@ http://ed-materializer-env.elasticbeanstalk.com/auth/validate_token/?uid=jenny@e
 
 Here is a sample POST request with auth headers are being passed along using the unix command `curl`.
 
-```
-curl -i -H "Accept: application/json" -H "Content-Type: application/json" -H "access_token: ACCESS_TOKEN_HERE" -H "client: CLIENT_NAME_HERE" -H "uid: ACCOUNT_EMAIL_HERE" -X POST -d '{"world_survey":{"system": "test", "commander": "test", "world": "A 1", "iron": "true"}}' http://ed-materializer-env.elasticbeanstalk.com/api/v2/world_surveys
-```
+`curl -i -H "Accept: application/json" -H "Content-Type: application/json" -H "access_token: ACCESS_TOKEN_HERE" -H "client: CLIENT_NAME_HERE" -H "uid: ACCOUNT_EMAIL_HERE" -X POST -d '{"world_survey":{"system": "test", "commander": "test", "world": "A 1", "iron": "true"}}' http://ed-materializer-env.elasticbeanstalk.com/api/v2/world_surveys`
 
 Note: at this time of writing we're still on v1/world_surveys

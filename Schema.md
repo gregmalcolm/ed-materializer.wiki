@@ -7,3 +7,4 @@ http://ed-materializer-env.elasticbeanstalk.com
 * Api
  * [V1](Schema---API-Version-1)
  * [V2](Schema---API-Version-2)
+   * [Stars](Schema---V2---Stars)

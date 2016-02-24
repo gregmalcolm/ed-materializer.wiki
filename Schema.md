@@ -6,4 +6,4 @@ http://ed-materializer-env.elasticbeanstalk.com
 * [Available HTTP Actions](Schema---HTTP Actions)
 * Api
  * [V1](Schema---API-Version-1)
- * V2
+ * [V2](Schema---API-Version-2)

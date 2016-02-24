@@ -8,4 +8,3 @@ Only one record is kept per star, the record is shared by commanders. The last c
 
 * Renamed `star_type` to `spectral_class` 
 * Renamed `subclass` to `spectral_subclass`
-* Adding spectral_subclass, chz_min_au and chz_max_au because the monster sheet has it. The CHZ fields are read only because they're calculated.

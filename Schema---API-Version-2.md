@@ -1,1 +1,1 @@
-[Stars](Schema---API-Version-2----Stars)
+[Stars](Schema---API-V2----Stars)

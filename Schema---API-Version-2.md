@@ -1,1 +1,0 @@
-[Stars](Schema---V2----Stars)

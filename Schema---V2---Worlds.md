@@ -16,3 +16,4 @@ Only one record is kept per world, the record is shared by commanders. The last 
 
 * Querying is slightly different from v1. No longer enclosing queries in "q". so ?system=Sol would filter on Sol 
 * No materials data is included in this table
+* Added image_url for attaching images from external sites like imgur

@@ -8,4 +8,5 @@ http://ed-materializer-env.elasticbeanstalk.com
   * [V1](Schema---API-Version-1)
   * V2
     * [Stars](Schema---V2---Stars)
-    * [Worlds](schema---v3---Worlds)
+    * [Worlds](Schema---V2---Worlds)
+    * [World Surveys](Schema---V2---World-Surveys)

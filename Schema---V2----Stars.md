@@ -14,3 +14,4 @@ Only one record is kept per star, the record is shared by commanders. The last c
 * Renamed `star_type` to `spectral_class` 
 * Renamed `subclass` to `spectral_subclass`
 * Renamed `note` to `notes`
+* Added image_url for attaching images from external sites like imgur

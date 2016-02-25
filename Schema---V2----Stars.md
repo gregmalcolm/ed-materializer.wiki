@@ -6,5 +6,6 @@ Only one record is kept per star, the record is shared by commanders. The last c
 
 ## Notes
 
+* Querying is slightly different from v1. No longer enclosing queries in "q". so ?system=Sol would filter on Sol 
 * Renamed `star_type` to `spectral_class` 
 * Renamed `subclass` to `spectral_subclass`

@@ -6,7 +6,7 @@ Sample with filtering:
 
 http://ed-materializer-env.elasticbeanstalk.com/api/v2/world_surveys?commander=marlon%20blake
 
-Currently worlds are imported from the "Monster" Distant Worlds spreadsheet [World](https://docs.google.com/spreadsheets/d/1LgMaX9n6Yp8DQKq-u-eF1HH2xQ-_aUgSfSJna6mTuLs/edit#gid=728822980) page.
+Currently worlds materials are imported from the "Monster" Distant Worlds spreadsheet [Surveys](https://docs.google.com/spreadsheets/d/1LgMaX9n6Yp8DQKq-u-eF1HH2xQ-_aUgSfSJna6mTuLs/edit#gid=574066838) page.
 
 This data supplements the Worlds interface with a list of which materials have been found on a world. Ideal for Jumpium Hunter type prospectors who want to just log the basics quickly. It is NOT required that a commander logs into the Worlds Table first.
 

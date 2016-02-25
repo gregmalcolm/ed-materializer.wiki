@@ -1,6 +1,6 @@
 http://ed-materializer-env.elasticbeanstalk.com/api/v2/stars/
 
-Currently stars are imported from the "Monster" Distant Worlds spreadsheet using an assumption that the primary star is "" for single star systems or "A" for multi-star systems.
+Currently stars are imported from the "Monster" Distant Worlds spreadsheet's [Systems](https://docs.google.com/spreadsheets/d/1LgMaX9n6Yp8DQKq-u-eF1HH2xQ-_aUgSfSJna6mTuLs/edit#gid=2126209210) page using an assumption that the primary star is "" for single star systems or "A" for multi-star systems.
 
 Only one record is kept per star, the record is shared by commanders. The last commander to update is the "updater" field. If it's imported from the monster spread sheet it'll be "DW Spreadsheet"
 

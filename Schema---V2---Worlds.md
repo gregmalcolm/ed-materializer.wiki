@@ -2,7 +2,7 @@ Details on each world being prospected
 
 http://ed-materializer-env.elasticbeanstalk.com/api/v2/worlds/
 
-Currently worlds are imported from the "Monster" Distant Worlds spreadsheet World page.
+Currently worlds are imported from the "Monster" Distant Worlds spreadsheet [World](https://docs.google.com/spreadsheets/d/1LgMaX9n6Yp8DQKq-u-eF1HH2xQ-_aUgSfSJna6mTuLs/edit#gid=728822980) page.
 
 No actual survey data is stored in this table.
 

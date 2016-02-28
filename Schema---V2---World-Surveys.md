@@ -10,6 +10,15 @@ Currently worlds materials are imported from the "Monster" Distant Worlds spread
 
 This data supplements the Worlds interface with a list of which materials have been found on a world. Ideal for Jumpium Hunter type prospectors who want to just log the basics quickly. It is NOT required that a commander logs into the Worlds Table first.
 
+## Filters
+
+* page
+* system
+* world
+* commander
+* updated_before
+* updated_after
+
 ## Notes / Updates
 
 * Right now v1 and v2 World Survey is using the same table on the server. V2 just limits the fields exposed to the world basics plus materials. V1 World Survey is deprecated so the extra columns will be deleted eventually.

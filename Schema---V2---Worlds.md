@@ -12,6 +12,13 @@ No actual survey data is stored in this table.
 
 Only one record is kept per world, the record is shared by commanders. The last commander to update is the "updater" field. If it's imported from the monster spread sheet it'll be "DW Spreadsheet"
 
+## Filters
+* page
+* system
+* world
+* updater
+* updated_before
+* updated_after
 ## Notes / Updates
 
 * Querying is slightly different from v1. No longer enclosing queries in "q". so ?system=Sol would filter on Sol 

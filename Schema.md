@@ -10,3 +10,4 @@ http://ed-materializer-env.elasticbeanstalk.com
     * [Stars](Schema---V2---Stars)
     * [Worlds](Schema---V2---Worlds)
     * [World Surveys](Schema---V2---World-Surveys)
+    * [Basecamps] (Schema---V2---Basecamps)

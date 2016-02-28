@@ -12,6 +12,7 @@ Only one record is kept per star, the record is shared by commanders. The last c
 * page
 * system
 * star
+* updater
 * updated_before
 * updated_after
 

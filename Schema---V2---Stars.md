@@ -9,6 +9,11 @@ Currently stars are imported from the "Monster" Distant Worlds spreadsheet's [Sy
 Only one record is kept per star, the record is shared by commanders. The last commander to update is the "updater" field. If it's imported from the monster spread sheet it'll be "DW Spreadsheet"
 
 ## Filters
+
+Add filters on the GET "index" round as querystring params in the url:
+
+(eg http://example.com/things/?filter1=a&filter2=b)
+
 * page
 * system
 * star

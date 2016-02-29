@@ -13,6 +13,11 @@ No actual survey data is stored in this table.
 Only one record is kept per world, the record is shared by commanders. The last commander to update is the "updater" field. If it's imported from the monster spread sheet it'll be "DW Spreadsheet"
 
 ## Filters
+
+Add filters on the GET "index" round as querystring params in the url:
+
+(eg http://example.com/things/?filter1=a&filter2=b)
+
 * page
 * system
 * world

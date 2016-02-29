@@ -18,6 +18,10 @@ Currently basecamps are imported from the "Monster" Distant Worlds spreadsheet [
 
 ## Index Filters
 
+Add filters on the GET "index" round as querystring params in the url:
+
+(eg http://example.com/things/?filter1=a&filter2=b)
+
 * page
 * world_id
 * name

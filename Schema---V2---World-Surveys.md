@@ -1,3 +1,5 @@
+**NOTE: I'm planning on changing this up a log shortly!**
+
 Details on what materials have been found on each world per commander
 
 http://ed-materializer-env.elasticbeanstalk.com/api/v2/world_surveys
@@ -22,3 +24,4 @@ This data supplements the Worlds interface with a list of which materials have b
 ## Notes / Updates
 
 * Right now v1 and v2 World Survey is using the same table on the server. V2 just limits the fields exposed to the world basics plus materials. V1 World Survey is deprecated so the extra columns will be deleted eventually.
+* **NOTE:** Going to change it so World Surveys using world_ids and the record is shared between commanders.

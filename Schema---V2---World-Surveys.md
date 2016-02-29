@@ -14,6 +14,10 @@ This data supplements the Worlds interface with a list of which materials have b
 
 ## Filters
 
+Add filters on the GET "index" round as querystring params in the url:
+
+(eg http://example.com/things/?filter1=a&filter2=b)
+
 * page
 * system
 * world

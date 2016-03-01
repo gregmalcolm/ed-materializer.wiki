@@ -1,10 +1,10 @@
 For basecamps set up on worlds for prospecting. For the hardened prospectors and scientist types.
 
-# Full Listing URL
+## Full Listing URL
 
 http://ed-materializer-env.elasticbeanstalk.com/api/v2/site_surveys?commander=Marlon%20Blake
 
-# Basecamp Nested URL
+## Basecamp Nested URL
 
 To create a Site Survey you must have a "Basecamp" to place it on. For convenience you can nest the basecamp route off of the basecamps unnested "show" route.
 
@@ -13,6 +13,8 @@ Example:
 http://ed-materializer-env.elasticbeanstalk.com/api/v2/basecamps/1/site_surveys
 
 This will show all basecamps for the basecamps of id 1. See (Basecamps)[Schema---V2---Basecamps] for a full catalog of basecamps.
+
+## Other details
 
 Currently site_surveys are imported from the "Monster" Distant Worlds spreadsheet [Logs](https://docs.google.com/spreadsheets/d/1LgMaX9n6Yp8DQKq-u-eF1HH2xQ-_aUgSfSJna6mTuLs/edit#gid=0) page.
 

@@ -18,6 +18,7 @@ When listing a basecamp by it's id a tree view is now provided which lists all c
 
 http://ed-materializer-env.elasticbeanstalk.com/api/v2/basecamps/825
 
+## Import details
 
 Currently basecamps are imported from the "Monster" Distant Worlds spreadsheet [Surveys](https://docs.google.com/spreadsheets/d/1LgMaX9n6Yp8DQKq-u-eF1HH2xQ-_aUgSfSJna6mTuLs/edit#gid=574066838) page.
 

@@ -12,6 +12,12 @@ No actual survey data is stored in this table.
 
 Only one record is kept per world, the record is shared by commanders. The last commander to update is the "updater" field. If it's imported from the monster spread sheet it'll be "DW Spreadsheet"
 
+## Tree view
+
+When listing a world by it's id a tree view is now provided which lists all depend information including world_surveys, basecamps and site_surveys:
+
+http://ed-materializer-env.elasticbeanstalk.com/api/v2/worlds/825
+
 ## Filters
 
 Add filters on the GET "index" round as querystring params in the url:

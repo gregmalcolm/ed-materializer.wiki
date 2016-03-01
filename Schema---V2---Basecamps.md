@@ -1,18 +1,23 @@
 For basecamps set up on worlds for prospecting. For the hardened prospectors and scientist types.
 
-# Full Listing URL
+## Full Listing URL
 
 http://ed-materializer-env.elasticbeanstalk.com/api/v2/basecamps
 
-# World Nested URL
+## World Nested URL
 
 To create a basecamp you must have a world to place it on. For convenience you can nest the basecamp route off of the worlds "show" route.
-
-Example:
 
 http://ed-materializer-env.elasticbeanstalk.com/api/v2/worlds/1/basecamps
 
 This will show all basecamps for the world of id 1. See (Worlds)[Schema---V2---Basecamps] for a full catalog of worlds.
+
+## Tree view
+
+When listing a basecamp by it's id a tree view is now provided which lists all child site_surveys:
+
+http://ed-materializer-env.elasticbeanstalk.com/api/v2/basecamps/825
+
 
 Currently basecamps are imported from the "Monster" Distant Worlds spreadsheet [Surveys](https://docs.google.com/spreadsheets/d/1LgMaX9n6Yp8DQKq-u-eF1HH2xQ-_aUgSfSJna6mTuLs/edit#gid=574066838) page.
 

@@ -25,6 +25,7 @@ Add filters on the GET "index" round as querystring params in the url:
 (eg http://example.com/things/?filter1=a&filter2=b)
 
 * page
+* world_id
 * basecamp_id
 * resource
 * commander

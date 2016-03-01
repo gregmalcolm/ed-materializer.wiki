@@ -36,3 +36,4 @@ Add filters on the GET "index" round as querystring params in the url:
 * Querying is slightly different from v1. No longer enclosing queries in "q". so ?system=Sol would filter on Sol 
 * No materials data is included in this table
 * Added image_url for attaching images from external sites like imgur
+* Now includes child tables in the json when listed as a GET #show route

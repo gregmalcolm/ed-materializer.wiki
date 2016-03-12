@@ -1,6 +1,6 @@
 For basecamps set up on worlds for prospecting. For the hardened prospectors and scientist types.
 
-Delete requests will only be honoured when received from the original creator and only if there are no dependent world surveys or basecamps linked.
+Delete requests will only be honoured when received from the original creator and only if there are no dependent site surveys linked.
 
 ## Full Listing URL
 

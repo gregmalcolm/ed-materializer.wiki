@@ -8,6 +8,8 @@ Currently stars are imported from the "Monster" Distant Worlds spreadsheet's [Sy
 
 Only one record is kept per star, the record is shared by commanders. The last commander to update is the "updater" field. If it's imported from the monster spread sheet it'll be "DW Spreadsheet"
 
+Delete requests will only be accepted when received from the original creator.
+
 ## Filters
 
 Add filters on the GET "index" round as querystring params in the url:
@@ -28,3 +30,4 @@ Add filters on the GET "index" round as querystring params in the url:
 * Renamed `subclass` to `spectral_subclass`
 * Renamed `note` to `notes`
 * Added image_url for attaching images from external sites like imgur
+* Application users (EDDiscovery) must submit a "user" root level param so we can descern if the request is legal for updates or deletes.

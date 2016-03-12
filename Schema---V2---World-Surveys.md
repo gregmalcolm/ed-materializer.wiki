@@ -2,6 +2,8 @@ Details on what materials have been found on each world per commander
 
 This data supplements the Worlds interface with a list of which materials have been found on a world. Ideal for Jumpium Hunter type prospectors who want to just log the basics quickly. It is NOT required that a commander logs into the Worlds Table first. For more detailed numerical logging see (Site Surveys)[Schema---V2---Site-Surveys]
 
+Delete requests will only be honoured when received from the original creator.
+
 ## Full Listing URL
 
 Example with filtering:
@@ -37,3 +39,4 @@ Add filters on the GET "index" round as querystring params in the url:
 
 * Right now v1 and v2 World Survey is using the same table on the server. V2 just limits the fields exposed to the world basics plus materials. V1 World Survey is deprecated so the extra columns will be deleted eventually.
 * **NOTE:** Going to change it so World Surveys using world_ids and the record is shared between commanders.
+* Application users (EDDiscovery) must submit a "user" root level param so we can discern if the request is legal for updates or deletes.

@@ -1,5 +1,7 @@
 For basecamps set up on worlds for prospecting. For the hardened prospectors and scientist types.
 
+Delete requests will only be honoured when received from the original creator and only if there are no dependent world surveys or basecamps linked.
+
 ## Full Listing URL
 
 http://ed-materializer-env.elasticbeanstalk.com/api/v2/basecamps
@@ -41,3 +43,4 @@ Add filters on the GET "index" round as querystring params in the url:
 
 * This route can be nested out from the worlds route
 * Site Surveys can be nested out from this unnested version of this route
+* Application users (EDDiscovery) must submit a "user" root level param so we can discern if the request is legal for updates or deletes.

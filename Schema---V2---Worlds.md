@@ -12,6 +12,8 @@ No actual survey data is stored in this table.
 
 Only one record is kept per world, the record is shared by commanders. The last commander to update is the "updater" field. If it's imported from the monster spread sheet it'll be "DW Spreadsheet"
 
+Delete requests will only be honoured when received from the original creator and only if there are no dependent world surveys or basecamps linked.
+
 ## Tree view
 
 When listing a world by it's id a tree view is now provided which lists all depend information including world_surveys, basecamps and site_surveys:
@@ -37,3 +39,4 @@ Add filters on the GET "index" round as querystring params in the url:
 * No materials data is included in this table
 * Added image_url for attaching images from external sites like imgur
 * Now includes child tables in the json when listed as a GET #show route
+* Application users (EDDiscovery) must submit a "user" root level param so we can discern if the request is legal for updates or deletes.

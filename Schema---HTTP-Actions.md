@@ -29,7 +29,7 @@ Filtering attributes vary. These are common options:
 
 Examples:
 
-Filter on commander and world: 
+Filter on updater and world: 
 
 `curl -i -H "Content-Type: application/json" http://ed-materializer-env.elasticbeanstalk.com/api/v2/stars/?updater=marlon%20blake&world=A&page=1`
 

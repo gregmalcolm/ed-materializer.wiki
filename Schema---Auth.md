@@ -24,10 +24,6 @@ The values you will need to send with requests are:
 * client
 
 When the session expires you will need to log in again.
-### Sign in
-
-#### POST /auth/sign_in
-
 
 ### Validation test
 

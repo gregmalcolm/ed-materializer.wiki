@@ -63,6 +63,11 @@ Note: change uid, access_token and client, to use your own auth tokens):
 
 `curl -i -H "Accept: application/json" -H "Content-Type: application/json" -H "access_token: ACCESS_TOKEN" -H "client: CLIENT" -H "uid: jenny@example.com" -X POST -d '{"world":{"system": "test", "updater": "test", "world": "A", "gravity": "1.3"}}' https://ed-materializer.herokuapp.com/api/v2/worlds`
 
+NOTE: Special "application" role users such as EDDiscovery will also need to submit a "user" param on the root level specifiying the commander name. This is a required field. EG:
+
+`curl -i -H "Accept: application/json" -H "Content-Type: application/json" -H "access_token: ACCESS_TOKEN" -H "client: CLIENT" -H "uid: jenny@example.com" -X POST -d '{"user", "Jameson", "world":{"system": "test", "updater": "test", "world": "A", "gravity": "1.3"}}' https://ed-materializer.herokuapp.com/api/v2/worlds`
+
+
 ### PATCH single record update
 
 Note: Requires an access_token. See [Auth](Schema---Auth)
@@ -75,6 +80,8 @@ This example assumes we want to change the record where id=4:
 
 If the return code is 204 then you were successful
 
+NOTE: Special "application" role users such as EDDiscovery will also need to submit a "user" param on the root level specifiying the commander name. This is a required field.
+
 ### DELETE single record
 
 Note: Requires an access_token. See [Auth](Schema---Auth)
@@ -84,3 +91,5 @@ Note: Requires an access_token. See [Auth](Schema---Auth)
 This example assumes we want to remove the record where id=4:
 
 `curl -i -H "Accept: application/json" -H "Content-Type: application/json" -H "access_token: ACCESS_TOKEN" -H "client: CLIENT" -H "uid: jenny@example.com" -X DELETE https://ed-materializer.herokuapp.com/api/v2/worlds/4`
+
+NOTE: Special "application" role users such as EDDiscovery will also need to submit a "user" param on the root level specifiying the commander name. This is a required field.

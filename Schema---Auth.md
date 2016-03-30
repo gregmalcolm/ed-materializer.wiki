@@ -36,10 +36,6 @@ https://github.com/lynndylanhurley/devise_token_auth
 
 ... except! Mine are prefixed by /auth/ route. So the full (relevent) list is:
 
-# Usage TL;DR
-
-The following routes are available for use by your client. These routes live relative to the path at which this engine is mounted (`auth` by default). These routes correspond to the defaults used by the [ng-token-auth](https://github.com/lynndylanhurley/ng-token-auth) module for [AngularJS](https://angularjs.org/) and the [jToker](https://github.com/lynndylanhurley/j-toker) plugin for [jQuery](https://jquery.com/).
-
 | path | method | purpose |
 |:-----|:-------|:--------|
 | /auth/    | POST   | Email registration. Requires **`email`**, **`password`**, and **`password_confirmation`** params. A verification email will be sent to the email address provided. Accepted params can be customized using the [`devise_parameter_sanitizer`](https://github.com/plataformatec/devise#strong-parameters) system. |

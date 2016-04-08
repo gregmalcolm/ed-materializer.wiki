@@ -1,6 +1,6 @@
-The live site is at:
+The api site is at:
 
-http://ed-materializer-env.elasticbeanstalk.com
+http://api.edmaterializer.com
 
 * [Auth](Schema---Auth)
 * [Available HTTP Actions](Schema---HTTP Actions)

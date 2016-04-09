@@ -1,3 +1,5 @@
+Extract from discord conversation:
+
 ### John Rutherford #117-Today at 4:34 AM
 
 Btw. @Marlon Blake (EDMaterializer)  if you are interested in the distance calculation it basically uses spherical coordinates by looking up the radius og the planet, only it converts long and lat into spherical coordinates.

@@ -31,3 +31,4 @@ Add filters on the GET "index" round as querystring params in the url:
 * Renamed `note` to `notes`
 * Added image_url for attaching images from external sites like imgur
 * Application users (EDDiscovery) must submit a "user" root level param so we can descern if the request is legal for updates or deletes.
+* System name changes (other than case changes) are not supported. To change a system name apply the change to the the new parent system resource.

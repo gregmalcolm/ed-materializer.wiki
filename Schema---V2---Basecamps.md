@@ -18,7 +18,7 @@ This will show all basecamps for the world of id 1. See (Worlds)[Schema---V2---B
 
 When listing a basecamp by it's id a tree view is now provided which lists all child site_surveys:
 
-http://ed-materializer-env.elasticbeanstalk.com/api/v2/basecamps/825
+http://api.edmaterializer.com/api/v2/basecamps/825
 
 ## Import details
 

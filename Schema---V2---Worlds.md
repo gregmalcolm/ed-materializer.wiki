@@ -40,3 +40,4 @@ Add filters on the GET "index" round as querystring params in the url:
 * Added image_url for attaching images from external sites like imgur
 * Now includes child tables in the json when listed as a GET #show route
 * Application users (EDDiscovery) must submit a "user" root level param so we can discern if the request is legal for updates or deletes.
+* System name changes (other than case changes) are not supported. To change a system name apply the change to the the new parent system resource.

@@ -12,7 +12,7 @@ Let's say we want to populate a Stars table from scratch.
 
 1) Download the stars json zipfile
 
-http://ed-materializer-env.elasticbeanstalk.com/api/v2/stars/download
+http://api.edmaterializer.com/api/v2/stars/download
 
 The download will be of mimetype application/zip.
 
@@ -20,7 +20,7 @@ Note: It may pause a little at first if it has to regenerate the zip file. It re
 
 2) (Optional) Verify the zipfile is correct by comparing md5 sums. The sum is here:
 
-http://ed-materializer-env.elasticbeanstalk.com/api/v2/stars/md5
+http://api.edmaterializer.com/api/v2/stars/md5
 
 There are lots of ways to run md5sum checks. Some details are here:
 
@@ -30,6 +30,6 @@ https://en.wikipedia.org/wiki/Md5sum
 
 4) Supplement with today's data from api:
 
-http://ed-materializer-env.elasticbeanstalk.com/api/v2/stars?updated_after=2016-16-03
+http://api.edmaterializer.com/api/v2/stars?updated_after=2016-16-03
 
 Note: Don't forget to adjust the data in the query param. Also there may be a few repeat entries.

@@ -1,10 +1,10 @@
 Details on each world being prospected
 
-http://ed-materializer-env.elasticbeanstalk.com/api/v2/worlds/
+http://api.edmaterializer.com/api/v2/worlds/
 
 With filtering:
 
-http://ed-materializer-env.elasticbeanstalk.com/api/v2/worlds?system=achenar
+http://api.edmaterializer.com/api/v2/worlds?system=achenar
 
 Currently worlds are imported from the "Monster" Distant Worlds spreadsheet [World](https://docs.google.com/spreadsheets/d/1LgMaX9n6Yp8DQKq-u-eF1HH2xQ-_aUgSfSJna6mTuLs/edit#gid=728822980) page.
 
@@ -18,7 +18,7 @@ Delete requests will only be honoured when received from the original creator an
 
 When listing a world by it's id a tree view is now provided which lists all depend information including world_surveys, basecamps and site_surveys:
 
-http://ed-materializer-env.elasticbeanstalk.com/api/v2/worlds/825
+http://api.edmaterializer.com/api/v2/worlds/825
 
 ## Filters
 

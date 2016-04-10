@@ -2,7 +2,7 @@ For basecamps set up on worlds for prospecting. For the hardened prospectors and
 
 ## Full Listing URL
 
-http://ed-materializer-env.elasticbeanstalk.com/api/v2/site_surveys?commander=Marlon%20Blake
+http://api.edmaterializer.com/api/v2/site_surveys?commander=Marlon%20Blake
 
 ## Basecamp Nested URL
 
@@ -10,7 +10,7 @@ To create a Site Survey you must have a "Basecamp" to place it on. For convenien
 
 Example:
 
-http://ed-materializer-env.elasticbeanstalk.com/api/v2/basecamps/1/site_surveys
+http://api.edmaterializer.com/api/v2/basecamps/1/site_surveys
 
 This will show all basecamps for the basecamps of id 1. See (Basecamps)[Schema---V2---Basecamps] for a full catalog of basecamps.
 

@@ -8,13 +8,13 @@ Delete requests will only be honoured when received from the original creator.
 
 Example with filtering:
 
-http://ed-materializer-env.elasticbeanstalk.com/api/v2/world_surveys?commander=marlon%20blake
+http://api.edmaterializer.com/api/v2/world_surveys?commander=marlon%20blake
 
 ## World Nested URL
 
 You can also access World Surveys by nesting off of a Worlds route:
 
-http://ed-materializer-env.elasticbeanstalk.com/api/v2/worlds/200/world_surveys
+http://api.edmaterializer.com/api/v2/worlds/200/world_surveys
 
 This will show all the worlds_surveys for the world of id 200.
 

@@ -2,6 +2,12 @@ The api site is at:
 
 http://api.edmaterializer.com
 
+When testing out CRUD operations it's probably best to try things out on the test server. Currently it's this:
+
+http://ed-materializer.herokuapp.com
+
+## Contents
+
 * [Auth](Schema---Auth)
 * [Available HTTP Actions](Schema---HTTP Actions)
 * Api

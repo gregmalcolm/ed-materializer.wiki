@@ -4,13 +4,13 @@ Delete requests will only be honoured when received from the original creator an
 
 ## Full Listing URL
 
-http://ed-materializer-env.elasticbeanstalk.com/api/v2/basecamps
+http://api.edmaterializer.com/api/v2/basecamps
 
 ## World Nested URL
 
 To create a basecamp you must have a world to place it on. For convenience you can nest the basecamp route off of the worlds "show" route.
 
-http://ed-materializer-env.elasticbeanstalk.com/api/v2/worlds/1/basecamps
+http://api.edmaterializer.com/api/v2/worlds/1/basecamps
 
 This will show all basecamps for the world of id 1. See (Worlds)[Schema---V2---Basecamps] for a full catalog of worlds.
 

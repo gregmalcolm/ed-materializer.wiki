@@ -39,6 +39,12 @@ Add filters on the GET "index" round as querystring params in the url:
 
 (when accessing through Worlds nested url you are of course filtering on world too)
 
+## Sorting
+
+Use `sort` (column name) and `direction` (asc or desc). Eg:
+
+`?sort=created_at&direction=desc`
+
 ## Notes / Updates
 
 * This route can be nested out from the worlds route

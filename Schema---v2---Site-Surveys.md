@@ -34,6 +34,12 @@ Add filters on the GET "index" round as querystring params in the url:
 * updated_before
 * updated_after
 
+## Sorting
+
+Use `sort` (column name) and `direction` (asc or desc). Eg:
+
+`?sort=created_at&direction=desc`
+
 (when accessing through Basecamps nested url you are of course filtering on basecamp too)
 
 ## Notes / Updates

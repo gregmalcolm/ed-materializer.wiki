@@ -35,6 +35,12 @@ Add filters on the GET "index" round as querystring params in the url:
 * updated_before
 * updated_after
 
+## Sorting
+
+Use `sort` (column name) and `direction` (asc or desc). Eg:
+
+`?sort=created_at&direction=desc`
+
 ## Notes / Updates
 
 * Right now v1 and v2 World Survey is using the same table on the server. V2 just limits the fields exposed to the world basics plus materials. V1 World Survey is deprecated so the extra columns will be deleted eventually.

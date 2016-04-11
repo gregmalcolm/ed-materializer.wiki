@@ -23,6 +23,12 @@ Add filters on the GET "index" round as querystring params in the url:
 * updated_before
 * updated_after
 
+## Sorting
+
+Use `sort` (column name) and `direction` (asc or desc). Eg:
+
+`?sort=created_at&direction=desc`
+
 ## Notes / Updates
 
 * Querying is slightly different from v1. No longer enclosing queries in "q". so ?system=Sol would filter on Sol 

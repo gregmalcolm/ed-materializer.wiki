@@ -22,6 +22,12 @@ Add filters on the GET "index" round as querystring params in the url:
 * updated_before
 * updated_after
 
+## Sorting
+
+Use `sort` (column name) and `direction` (asc or desc). Eg:
+
+`?sort=created_at&direction=desc`
+
 ## Notes / Updates
 
 * Application users (EDDiscovery) must submit a "user" root level param so we can descern if the request is legal for updates or deletes.

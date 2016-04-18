@@ -8,7 +8,7 @@ This is a good place to try out the API without messing up the live data.
 
 Production:
 
-http://edmaterializer.com/
+http://api.edmaterializer.com/
 
 ## Schema
 

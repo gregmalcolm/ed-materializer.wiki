@@ -18,5 +18,5 @@ http://ed-materializer.herokuapp.com
     * [Worlds](Schema---V2---Worlds)
     * [World Surveys](Schema---V2---World-Surveys)
     * [Basecamps] (Schema---V2---Basecamps)
-    * [Site Surveys] (Schema---v2---Site-Surveys)
+    * [Surveys] (Schema---v2---Surveys)
 * [Daily Data Dumps](Schema---Daily-Data-Dumps)

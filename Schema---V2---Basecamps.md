@@ -1,6 +1,4 @@
-For basecamps set up on worlds for prospecting. For the hardened prospectors and scientist types.
-
-Delete requests will only be honoured when received from the original creator and only if there are no dependent site surveys linked.
+Basecamps can optionally be added to worlds and be referenced by Surveys (using basecamp_id). They provide some details about the locations of surveys and the kind of terrain at the start point. More useful to scientific prospectors.
 
 ## Full Listing URL
 

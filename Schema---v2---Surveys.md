@@ -2,7 +2,7 @@ For basecamps set up on worlds for prospecting. For the hardened prospectors and
 
 ## Full Listing URL
 
-http://api.edmaterializer.com/api/v2/site_surveys?commander=Marlon%20Blake
+http://api.edmaterializer.com/api/v2/surveys?commander=Marlon%20Blake
 
 ## Basecamp Nested URL
 
@@ -10,13 +10,13 @@ To create a Site Survey you must have a "Basecamp" to place it on. For convenien
 
 Example:
 
-http://api.edmaterializer.com/api/v2/basecamps/1/site_surveys
+http://api.edmaterializer.com/api/v2/basecamps/1/surveys
 
 This will show all basecamps for the basecamps of id 1. See (Basecamps)[Schema---V2---Basecamps] for a full catalog of basecamps.
 
 ## Other details
 
-Currently site_surveys are imported from the "Monster" Distant Worlds spreadsheet [Logs](https://docs.google.com/spreadsheets/d/1LgMaX9n6Yp8DQKq-u-eF1HH2xQ-_aUgSfSJna6mTuLs/edit#gid=0) page.
+Currently surveys are imported from the "Monster" Distant Worlds spreadsheet [Logs](https://docs.google.com/spreadsheets/d/1LgMaX9n6Yp8DQKq-u-eF1HH2xQ-_aUgSfSJna6mTuLs/edit#gid=0) page.
 
 Site Surveys differ from World Surveys in that they require a basecamp and are stored on a per commander basis. It's ideal for the serious scientist/researcher type.
 

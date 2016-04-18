@@ -8,11 +8,11 @@ http://api.edmaterializer.com/api/v2/worlds?system=achenar
 
 Currently worlds are imported from the "Monster" Distant Worlds spreadsheet [World](https://docs.google.com/spreadsheets/d/1LgMaX9n6Yp8DQKq-u-eF1HH2xQ-_aUgSfSJna6mTuLs/edit#gid=728822980) page.
 
-No actual survey data is stored in this table.
-
 Only one record is kept per world, the record is shared by commanders. The last commander to update is the "updater" field. If it's imported from the monster spread sheet it'll be "DW Spreadsheet"
 
-Delete requests will only be honoured when received from the original creator and only if there are no dependent world surveys or basecamps linked.
+The world's id is used as a foreign key (world_id) for Basecamps, Surveys and World Surveys
+
+Delete requests will only be honoured when received from the original creator and only if there are no dependent surveys, world surveys or basecamps linked.
 
 ## Tree view
 

@@ -14,12 +14,6 @@ The world's id is used as a foreign key (world_id) for Basecamps, Surveys and Wo
 
 Delete requests will only be honoured when received from the original creator and only if there are no dependent surveys, world surveys or basecamps linked.
 
-## Tree view
-
-When listing a world by it's id a tree view is now provided which lists all depend information including world_surveys, basecamps and site_surveys:
-
-http://api.edmaterializer.com/api/v2/worlds/825
-
 ## Filters
 
 Add filters on the GET "index" round as querystring params in the url:
@@ -47,3 +41,4 @@ Use `sort` (column name) and `direction` (asc or desc). Eg:
 * Now includes child tables in the json when listed as a GET #show route
 * Application users (EDDiscovery) must submit a "user" root level param so we can discern if the request is legal for updates or deletes.
 * System name changes (other than case changes) are not supported. To change a system name apply the change to the the new parent system resource.
+* Dropping "Tree view" support for now. It may come back as param option later.

@@ -12,12 +12,6 @@ http://api.edmaterializer.com/api/v2/worlds/1/basecamps
 
 This will show all basecamps for the world of id 1. See (Worlds)[Schema---V2---Basecamps] for a full catalog of worlds.
 
-## Tree view
-
-When listing a basecamp by it's id a tree view is now provided which lists all child site_surveys:
-
-http://api.edmaterializer.com/api/v2/basecamps/825
-
 ## Import details
 
 Currently basecamps are imported from the "Monster" Distant Worlds spreadsheet [Surveys](https://docs.google.com/spreadsheets/d/1LgMaX9n6Yp8DQKq-u-eF1HH2xQ-_aUgSfSJna6mTuLs/edit#gid=574066838) page.
@@ -48,3 +42,4 @@ Use `sort` (column name) and `direction` (asc or desc). Eg:
 * This route can be nested out from the worlds route
 * Site Surveys can be nested out from this unnested version of this route
 * Application users (EDDiscovery) must submit a "user" root level param so we can discern if the request is legal for updates or deletes.
+* Dropping "Tree view" support for now. It may come back as param option later.

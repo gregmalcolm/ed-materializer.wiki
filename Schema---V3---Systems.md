@@ -1,8 +1,8 @@
-http://api.edmaterializer.com/api/v2/systems/
+http://api.edmaterializer.com/api/v3/systems/
 
 With filtering:
 
-http://api.edmaterializer.com/api/v2/systems/?system=HIP%2098020
+http://api.edmaterializer.com/api/v3/systems/?system=HIP%2098020
 
 Currently systems are imported from the "Monster" Distant Worlds spreadsheet's [Systems](https://docs.google.com/spreadsheets/d/1LgMaX9n6Yp8DQKq-u-eF1HH2xQ-_aUgSfSJna6mTuLs/edit#gid=2126209210) page. At some point we will want to pull this data from EDSM but it'll do for now. Consumers of this app may be better off pulling from EDSM directly in the mean time.
 

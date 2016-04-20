@@ -1,18 +1,18 @@
-World Surveys are read only and respresent a composite of materials found as (Survey)[Schema---V2---Surveys]. Each material is stored as a boolean value; either it has been found or it has not.
+World Surveys are read only and respresent a composite of materials found as (Survey)[Schema---V3---Surveys]. Each material is stored as a boolean value; either it has been found or it has not.
 
 ## Full Listing URL
 
 Example with filtering:
 
-http://api.edmaterializer.com/api/v2/world_surveys
+http://api.edmaterializer.com/api/v3/world_surveys
 
 ## World Nested URL
 
 You can also access World Surveys by nesting off of a Worlds route:
 
-http://api.edmaterializer.com/api/v2/worlds/200/world_surveys
+http://api.edmaterializer.com/api/v3/worlds/1588/world_surveys
 
-This will show all the worlds_surveys for the world of id 200.
+This will show all the worlds_surveys for the world of id 1588.
 
 ## Other details
 

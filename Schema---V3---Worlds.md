@@ -1,10 +1,10 @@
 Details on each world being prospected
 
-http://api.edmaterializer.com/api/v2/worlds/
+http://api.edmaterializer.com/api/v3/worlds/
 
 With filtering:
 
-http://api.edmaterializer.com/api/v2/worlds?system=achenar
+http://api.edmaterializer.com/api/v3/worlds?system=achenar
 
 Currently worlds are imported from the "Monster" Distant Worlds spreadsheet [World](https://docs.google.com/spreadsheets/d/1LgMaX9n6Yp8DQKq-u-eF1HH2xQ-_aUgSfSJna6mTuLs/edit#gid=728822980) page.
 

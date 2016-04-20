@@ -1,0 +1,21 @@
+### V1
+
+world_surveys and and stars_surveys are offered for bare bones logging
+
+### V2
+
+Expanded offering to cover all the essentials of the "Monster" prospecting spreadsheet. resources now offered:
+
+* Systems
+* Worlds
+* Stars
+* Surveys
+* World Surveys
+
+V1 Was deprecated shortly afterwards
+
+### 20 April 2016 - V3 - Move to JSON API format json
+
+Originally the JSON format was in "Active Model Serializer" format, which was a Rails-centric format. In order to support the Ember.js frontend app and become more scalable it has become necessary to move to a more modern format, JSON API:
+
+http://jsonapi.org/

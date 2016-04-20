@@ -2,15 +2,15 @@ Basecamps can optionally be added to worlds and be referenced by Surveys (using 
 
 ## Full Listing URL
 
-http://api.edmaterializer.com/api/v2/basecamps
+http://api.edmaterializer.com/api/v3/basecamps
 
 ## World Nested URL
 
 To create a basecamp you must have a world to place it on. For convenience you can nest the basecamp route off of the worlds "show" route.
 
-http://api.edmaterializer.com/api/v2/worlds/1/basecamps
+http://api.edmaterializer.com/api/v3/worlds/1588/basecamps
 
-This will show all basecamps for the world of id 1. See (Worlds)[Schema---V2---Basecamps] for a full catalog of worlds.
+This will show all basecamps for the world of id 1588. See (Worlds)[Schema---V3---Basecamps] for a full catalog of worlds.
 
 ## Import details
 

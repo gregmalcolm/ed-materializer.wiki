@@ -4,13 +4,13 @@ World Surveys are read only and respresent a composite of materials found as (Su
 
 Example with filtering:
 
-http://api.edmaterializer.com/api/v3/world_surveys
+http://api.edmaterializer.com/api/v3/world-surveys
 
 ## World Nested URL
 
 You can also access World Surveys by nesting off of a Worlds route:
 
-http://api.edmaterializer.com/api/v3/worlds/1588/world_surveys
+http://api.edmaterializer.com/api/v3/worlds/1588/world-surveys
 
 This will show all the worlds_surveys for the world of id 1588.
 

@@ -53,7 +53,7 @@ https://github.com/lynndylanhurley/devise_token_auth
 
 After logging in and retrieving the tokens you can test your validation tokens with this GET url (subtituating the 3 params with your tokens):
 
-http://ed-materializer-env.elasticbeanstalk.com/auth/validate_token/?uid=jenny@example.com&access-token=TOKEN_HERE&client=CLIENT_HERE
+http://api.edmaterializer.com/auth/validate_token/?uid=jenny@example.com&access-token=TOKEN_HERE&client=CLIENT_HERE
 
 ### Sample request
 

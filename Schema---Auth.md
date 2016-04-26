@@ -59,4 +59,4 @@ http://ed-materializer-env.elasticbeanstalk.com/auth/validate_token/?uid=jenny@e
 
 Here is a sample POST request with auth headers are being passed along using the unix command `curl`.
 
-`curl -i -H "Accept: application/json" -H "Content-Type: application/json" -H "access_token: ACCESS_TOKEN_HERE" -H "client: CLIENT_NAME_HERE" -H "uid: ACCOUNT_EMAIL_HERE" -X POST -d '{"world":{"system_name": "Testenar", "updater": "test", "world": "Test World"}}' http://api.edmaterializer.com/api/v3/worlds`
+`curl -i -H "Accept: application/json" -H "Content-Type: application/json" -H "access-token: ACCESS_TOKEN_HERE" -H "client: CLIENT_NAME_HERE" -H "uid: ACCOUNT_EMAIL_HERE" -X POST -d '{"world":{"system_name": "Testenar", "updater": "test", "world": "Test World"}}' http://api.edmaterializer.com/api/v3/worlds`

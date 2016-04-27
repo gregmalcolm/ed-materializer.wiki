@@ -18,7 +18,7 @@ Alternatively it is possible to create individual commander profiles and make ch
 
 Example:
 
-`curl -i -H "Accept: application/json" -H "Content-Type: application/json" -X POST -d '{"email": "jenny@example.com", "password": "SECRET"}' http://api.edmaterializer.com/auth/sign_in`
+`curl -i -H "Accept: application/vnd.json+api" -H "Content-Type: application/vnd.json+api" -X POST -d '{"email": "jenny@example.com", "password": "SECRET"}' http://api.edmaterializer.com/auth/sign_in`
 
 This will give you the necessary tokens in the header response.
 
@@ -59,4 +59,4 @@ http://api.edmaterializer.com/auth/validate_token/?uid=jenny@example.com&access-
 
 Here is a sample POST request with auth headers are being passed along using the unix command `curl`.
 
-`curl -i -H "Accept: application/json" -H "Content-Type: application/json" -H "access-token: ACCESS_TOKEN_HERE" -H "client: CLIENT_NAME_HERE" -H "uid: ACCOUNT_EMAIL_HERE" -X POST -d '{"world":{"system_name": "Testenar", "updater": "test", "world": "Test World"}}' http://api.edmaterializer.com/api/v3/worlds`
+`curl -i -H "Accept: application/vnd.json+api" -H "Content-Type: application/vnd.json+api" -H "access-token: ACCESS_TOKEN_HERE" -H "client: CLIENT_NAME_HERE" -H "uid: ACCOUNT_EMAIL_HERE" -X POST -d '{"data": {"attributes": {"system-name": "TestSystem", "updater": "Marlon Blake", "world": "Marlingrad"}, "type"=>"worlds"}}' http://api.edmaterializer.com/api/v3/worlds`

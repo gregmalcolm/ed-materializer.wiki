@@ -1,4 +1,4 @@
-World Surveys are read only and respresent a composite of materials found as (Survey)[Schema---V4---Surveys]. Each material is stored as a boolean value; either it has been found or it has not.
+World Surveys are read only and respresent a composite of materials found as [Survey](Schema---V4---Surveys). Each material is stored as a boolean value; either it has been found or it has not.
 
 ## Full Listing URL
 

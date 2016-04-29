@@ -1,10 +1,10 @@
-World Surveys are read only and respresent a composite of materials found as (Survey)[Schema---V3---Surveys]. Each material is stored as a boolean value; either it has been found or it has not.
+World Surveys are read only and respresent a composite of materials found as (Survey)[Schema---V4---Surveys]. Each material is stored as a boolean value; either it has been found or it has not.
 
 ## Full Listing URL
 
 Example with filtering:
 
-http://api.edmaterializer.com/api/v3/world-surveys
+http://api.edmaterializer.com/api/v4/world-surveys
 
 ## World Nested URL
 

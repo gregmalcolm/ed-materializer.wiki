@@ -4,13 +4,7 @@ Basecamps can optionally be added to worlds and be referenced by Surveys (using 
 
 http://api.edmaterializer.com/api/v3/basecamps
 
-## World Nested URL
-
-To create a basecamp you must have a world to place it on. For convenience you can nest the basecamp route off of the worlds "show" route.
-
-http://api.edmaterializer.com/api/v3/worlds/1588/basecamps
-
-This will show all basecamps for the world of id 1588. See (Worlds)[Schema---V3---Basecamps] for a full catalog of worlds.
+This will show all basecamps for the world of id 1588. See (Worlds)[Schema---V4---Basecamps] for a full catalog of worlds.
 
 ## Import details
 
@@ -43,3 +37,4 @@ Use `sort` (column name) and `direction` (asc or desc). Eg:
 * Site Surveys can be nested out from this unnested version of this route
 * Application users (EDDiscovery) must submit a "user" root level param so we can discern if the request is legal for updates or deletes.
 * Dropping "Tree view" support for now. It may come back as param option later.
+* Using JSON API schema now (http://jsonapi.org/)

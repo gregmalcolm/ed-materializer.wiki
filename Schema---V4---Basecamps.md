@@ -2,7 +2,7 @@ Basecamps can optionally be added to worlds and be referenced by Surveys (using 
 
 ## Full Listing URL
 
-http://api.edmaterializer.com/api/v3/basecamps
+http://api.edmaterializer.com/api/v4/basecamps
 
 This will show all basecamps for the world of id 1588. See (Worlds)[Schema---V4---Basecamps] for a full catalog of worlds.
 

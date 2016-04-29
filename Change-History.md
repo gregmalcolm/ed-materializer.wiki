@@ -21,3 +21,9 @@ Originally the JSON format was in "Active Model Serializer" format, which was a 
 http://jsonapi.org/
 
 V2 will be immediately deprecated.
+
+### 28 April 2016 - V4 - Make PATCH/POST Payloads JSON API compliant
+
+Initially it looked like I could just send payloads in ActiveRecord::Model schema style as before, but that was because I wasn't sending the correct mime-type in my tests ( application/vnd.json+api ).
+
+V3 Will stay around for a little while until EDDiscovery is updated.

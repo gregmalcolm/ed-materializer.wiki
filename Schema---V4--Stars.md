@@ -1,8 +1,8 @@
-http://api.edmaterializer.com/api/v3/stars/
+http://api.edmaterializer.com/api/v4/stars/
 
 With filtering:
 
-http://api.edmaterializer.com/api/v3/stars/?system=HIP%2098020
+http://api.edmaterializer.com/api/v4/stars/?system=HIP%2098020
 
 Currently stars are imported from the "Monster" Distant Worlds spreadsheet's [Systems](https://docs.google.com/spreadsheets/d/1LgMaX9n6Yp8DQKq-u-eF1HH2xQ-_aUgSfSJna6mTuLs/edit#gid=2126209210) page using an assumption that the primary star is "" for single star systems or "A" for multi-star systems.
 

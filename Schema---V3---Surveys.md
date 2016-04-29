@@ -73,3 +73,4 @@ Use `sort` (column name) and `direction` (asc or desc). Eg:
 ## Notes / Updates
 
 * Site Survey is now Survey. World Surveys are derived from a combination of World Survey data minus error flagged records.
+* Using JSON API schema now (http://jsonapi.org/)

@@ -2,17 +2,9 @@ A full list of surveys. Each survey is owned by a commander and updated using th
 
 ## Full Listing URL
 
-http://api.edmaterializer.com/api/v3/surveys?commander=Marlon%20Blake
+http://api.edmaterializer.com/api/v4/surveys?commander=Marlon%20Blake
 
-## World Nested URL
-
-Each Survey must be linked to an existing World via world_id. For convenience you can nest the basecamp route off of the basecamps unnested "show" route.
-
-Example:
-
-http://api.edmaterializer.com/api/v3/worlds/1588/surveys
-
-This will show all Surveys for the worlds of id 1588. See (Worlds)[Schema---V3---Worlds] for a full catalog of worlds.
+This will show all Surveys for the worlds of id 1588. See (Worlds)[Schema---V4---Worlds] for a full catalog of worlds.
 
 A Survey also creates a link to survey_id during updates for convenience. A basecamp can be associated with a survey via the basecamp_id
 
@@ -42,7 +34,7 @@ When unflagging the record the description does not need to be set.
 
 ## World Surveys
 
-A (World Survey)[Schema---V3---World-Surveys] record is maintained for each world based on the combination of existing Survey records. Error Flagged Survey's are disregarded in this calculation.
+A (World Survey)[Schema---V4---World-Surveys] record is maintained for each world based on the combination of existing Survey records. Error Flagged Survey's are disregarded in this calculation.
 
 ## Other details
 

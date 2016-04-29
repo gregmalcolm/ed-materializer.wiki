@@ -1,10 +1,10 @@
 Details on each world being prospected
 
-http://api.edmaterializer.com/api/v3/worlds/
+http://api.edmaterializer.com/api/v4/worlds/
 
 With filtering:
 
-http://api.edmaterializer.com/api/v3/worlds?system=achenar
+http://api.edmaterializer.com/api/v4/worlds?system=achenar
 
 Currently worlds are imported from the "Monster" Distant Worlds spreadsheet [World](https://docs.google.com/spreadsheets/d/1LgMaX9n6Yp8DQKq-u-eF1HH2xQ-_aUgSfSJna6mTuLs/edit#gid=728822980) page.
 
@@ -39,3 +39,4 @@ Use `sort` (column name) and `direction` (asc or desc). Eg:
 * Now includes child tables in the json when listed as a GET #show route
 * Application users (EDDiscovery) must submit a "user" root level param so we can discern if the request is legal for updates or deletes.
 * System name changes (other than case changes) are not supported. To change a system name apply the change to the the new parent system resource.
+* Using JSON API schema now (http://jsonapi.org/)

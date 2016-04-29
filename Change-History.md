@@ -12,10 +12,6 @@ http://jsonapi.org/
 
 V2 will be immediately deprecated.
 
-### Jan 2016 - V1
-
-world_surveys and and stars_surveys are offered for bare bones logging
-
 ### Feb 2016 - V2
 
 Expanded offering to cover all the essentials of the "Monster" prospecting spreadsheet. resources now offered:
@@ -27,3 +23,7 @@ Expanded offering to cover all the essentials of the "Monster" prospecting sprea
 * World Surveys
 
 V1 Was deprecated shortly afterwards
+
+### Jan 2016 - V1
+
+world_surveys and and stars_surveys are offered for bare bones logging

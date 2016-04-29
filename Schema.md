@@ -15,11 +15,15 @@ http://jsonapi.org/
 * [Auth](Schema---Auth)
 * [Available HTTP Actions](Schema---HTTP Actions)
 * Api
-  * V3 -
-    * [Systems](Schema---V3---Systems) (Not required. EDSM does this better)
-    * [Stars](Schema---V3---Stars)
-    * [Worlds](Schema---V3---Worlds)
-    * [World Surveys](Schema---V3---World-Surveys)
-    * [Basecamps] (Schema---V3---Basecamps)
-    * [Surveys] (Schema---v3---Surveys)
+  * V3 (Deprecated) 
+    * Same as V4 but the POSTS and PATCH requests are sending in old style
+      ActiveRecord::Model format. In v4 they're sent as JSON API data/attributes
+      and data/relationships.
+  * V4 -
+    * [Systems](Schema---V4---Systems) (Not required. EDSM does this better)
+    * [Stars](Schema---V4---Stars)
+    * [Worlds](Schema---V4---Worlds)
+    * [World Surveys](Schema---V4---World-Surveys)
+    * [Basecamps] (Schema---V4---Basecamps)
+    * [Surveys] (Schema---v4---Surveys)
 * [Daily Data Dumps](Schema---Daily-Data-Dumps)

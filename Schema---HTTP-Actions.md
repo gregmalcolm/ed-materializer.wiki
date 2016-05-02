@@ -2,7 +2,15 @@ Currently most of the resources available via the API confirm to basic CRUD patt
 
 http//ed-materializer.herokuapp.com/
 
+When you've tested with the test surver, you can then work with the production server:
+
+http://api.edmaterializer.com
+
 This server will be used for the examples here to avoid accidents.
+
+The API schema is in JSON API format:
+
+http://jsonapi.org/
 
 ## GET "index" urls
 
@@ -65,11 +73,11 @@ Curl example:
 
 Note: change uid, access_token and client, to use your own auth tokens):
 
-`curl -i -H "Accept: application/json" -H "Content-Type: application/json" -H "access_token: ACCESS_TOKEN" -H "client: CLIENT" -H "uid: jenny@example.com" -X POST -d '{"world":{"system": "test", "updater": "test", "world": "A", "gravity": "1.3"}}' http//ed-materializer.herokuapp.com/api/v4/worlds`
+`curl -i -H "Accept: application/json" -H "Content-Type: application/json" -H "access_token: ACCESS_TOKEN" -H "client: CLIENT" -H "uid: jenny@example.com" -X POST -d '{"data":{"type": "worlds", "attributes": {"system-name": "test", "updater": "test", "world": "A", "gravity": "1.3"}}}' http//ed-materializer.herokuapp.com/api/v4/worlds`
 
 NOTE: Special "application" role users such as EDDiscovery will also need to submit a "user" param on the root level specifiying the commander name. This is a required field. EG:
 
-`curl -i -H "Accept: application/json" -H "Content-Type: application/json" -H "access_token: ACCESS_TOKEN" -H "client: CLIENT" -H "uid: jenny@example.com" -X POST -d '{"user", "Jameson", "world":{"system": "test", "updater": "test", "world": "A", "gravity": "1.3"}}' http//ed-materializer.herokuapp.com/api/v4/worlds`
+`curl -i -H "Accept: application/json" -H "Content-Type: application/json" -H "access_token: ACCESS_TOKEN" -H "client: CLIENT" -H "uid: jenny@example.com" -X POST -d '{"user", "Jameson", "data":{"type": "worlds", "attributes": {"system-name": "test", "updater": "test", "world": "A", "gravity": "1.3"}}}' http//ed-materializer.herokuapp.com/api/v4/worlds`
 
 
 ### PATCH single record update
@@ -82,9 +90,9 @@ or if you can't use PATCH for some reason:
 `PUT /api/v4/worlds/:id'
 
 
-This example assumes we want to change the record where id=4:
+This example assumes we want to change the record where id=4.
 
-`curl -i -H "Accept: application/json" -H "Content-Type: application/json" -H "access_token: ACCESS_TOKEN" -H "client: CLIENT" -H "uid: jenny@example.com" -X PATCH -d '{"world_survey":{"system": "test2", "updater": "test", "world": "A 1", "gravity": "3.3"}}' http//ed-materializer.herokuapp.com/api/v4/worlds/4`
+`curl -i -H "Accept: application/json" -H "Content-Type: application/json" -H "access_token: ACCESS_TOKEN" -H "client: CLIENT" -H "uid: jenny@example.com" -X PATCH -d '{"data":{"id": 4, "type": "worlds", "attributes": {"system-name": "test2", "updater": "test", "world": "A 1", "gravity": "3.3"}}}' http//ed-materializer.herokuapp.com/api/v4/worlds/4`
 
 If the return code is 204 then you were successful
 

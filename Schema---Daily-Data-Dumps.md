@@ -33,3 +33,10 @@ https://en.wikipedia.org/wiki/Md5sum
 http://api.edmaterializer.com/api/v4/stars?updated_after=2016-16-03
 
 Note: Don't forget to adjust the data in the query param. Also there may be a few repeat entries.
+
+So the full list is (as of v4):
+http://api.edmaterializer.com/api/v4/stars/download
+http://api.edmaterializer.com/api/v4/worlds/download
+http://api.edmaterializer.com/api/v4/surveys/download
+http://api.edmaterializer.com/api/v4/world_surveys/download
+http://api.edmaterializer.com/api/v4/basecamps/download

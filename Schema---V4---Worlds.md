@@ -24,6 +24,7 @@ Add filters on the GET "index" round as querystring params in the url:
 * system
 * world
 * updater
+* creator
 * updated_before
 * updated_after
 

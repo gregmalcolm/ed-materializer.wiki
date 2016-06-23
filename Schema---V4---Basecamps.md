@@ -20,6 +20,7 @@ Add filters on the GET "index" round as querystring params in the url:
 * world_id
 * name
 * updater
+* creator
 * updated_before
 * updated_after
 

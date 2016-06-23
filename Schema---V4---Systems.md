@@ -19,6 +19,7 @@ Add filters on the GET "index" round as querystring params in the url:
 * page
 * system
 * updater
+* creator
 * updated_before
 * updated_after
 
